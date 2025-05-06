@@ -1,7 +1,7 @@
 Spark Puppet Webapp Sample
 ==========================
 
-Sample hello world webapp
+Sample hello world webapp changed
 
 ```
 mvn clean package
