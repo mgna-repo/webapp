@@ -12,3 +12,4 @@ Change made for pull request by @notsarthak
 
 
 
+Version 2.0 update by Chetan
